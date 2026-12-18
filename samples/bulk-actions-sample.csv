@@ -1,0 +1,10 @@
+AppId,Action,Principals,Access,TargetEnvironmentId
+# One row per app. Lines starting with # are ignored. Columns other than AppId are optional:
+# empty values fall back to the dashboard fields (or -Action/-Principals/-Access/-TargetEnvironmentId in CLI mode).
+# Actions: Block, Unblock, Delete, Share, Unshare, Reshare, AddOwner, RemoveOwner, Copy, Move, CreateLink, RevokeLinks,
+#          InventoryReport, SharingReport, OrphanReport, RiskReport, StaleReport. Use AppId * for all apps.
+# Separate multiple principals with ; (or quote the cell and use commas).
+00000000-0000-0000-0000-000000000001,Block,,,
+00000000-0000-0000-0000-000000000002,Share,user1@contoso.com;Sales Team@contoso.com,play,
+00000000-0000-0000-0000-000000000003,AddOwner,newowner@contoso.com,,
+00000000-0000-0000-0000-000000000004,Move,,,11111111-2222-3333-4444-555555555555
